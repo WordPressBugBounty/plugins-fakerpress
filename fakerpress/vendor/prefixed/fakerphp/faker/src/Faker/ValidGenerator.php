@@ -6,7 +6,7 @@ use FakerPress\ThirdParty\Faker\Extension\Extension;
 
 /**
  * Proxy for other generators, to return only valid values. Works with
- * Faker\Generator\Base->valid()
+ * FakerPress\ThirdParty\Faker\Generator\Base->valid()
  *
  * @mixin Generator
  */

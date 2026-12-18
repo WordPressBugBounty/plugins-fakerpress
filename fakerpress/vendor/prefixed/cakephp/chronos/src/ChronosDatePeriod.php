@@ -21,7 +21,7 @@ use Iterator;
  * DatePeriod wrapper that returns Chronos instances.
  *
  * @template TKey int
- * @template TValue \Cake\Chronos\ChronosDate
+ * @template TValue \FakerPress\ThirdParty\Cake\Chronos\ChronosDate
  * @template-implements \Iterator<int, \FakerPress\ThirdParty\Cake\Chronos\ChronosDate>
  */
 class ChronosDatePeriod implements Iterator

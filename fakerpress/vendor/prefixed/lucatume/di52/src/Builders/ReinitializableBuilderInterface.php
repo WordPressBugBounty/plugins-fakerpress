@@ -1,16 +1,16 @@
 <?php
-
 /**
  * The API provided by a Builder that can be re-initialized.
  *
- * @package FakerPress\ThirdParty\lucatume\DI52\Builders
+ * @package lucatume\DI52\Builders
  */
+
 namespace FakerPress\ThirdParty\lucatume\DI52\Builders;
 
 /**
  * Interface ReinitializableBuilderInterface
  *
- * @package \FakerPress\ThirdParty\lucatume\DI52\Builders
+ * @package lucatume\DI52\Builders
  */
 interface ReinitializableBuilderInterface
 {

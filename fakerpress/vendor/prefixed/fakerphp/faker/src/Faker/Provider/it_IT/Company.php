@@ -85,7 +85,7 @@ class Company extends \FakerPress\ThirdParty\Faker\Provider\Company
      *
      * @return string
      *
-     * @deprecated use {@link \Faker\Provider\it_IT\Company::vat()} instead
+     * @deprecated use {@link \FakerPress\ThirdParty\Faker\Provider\it_IT\Company::vat()} instead
      * @see \FakerPress\ThirdParty\Faker\Provider\it_IT\Company::vat()
      */
     public static function vatId()

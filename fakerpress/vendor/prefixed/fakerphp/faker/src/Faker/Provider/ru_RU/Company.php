@@ -105,7 +105,7 @@ class Company extends \FakerPress\ThirdParty\Faker\Provider\Company
      *
      * @return string
      *
-     * @deprecated use {@link \Faker\Provider\ru_RU\Company::inn10()} instead
+     * @deprecated use {@link \FakerPress\ThirdParty\Faker\Provider\ru_RU\Company::inn10()} instead
      * @see \FakerPress\ThirdParty\Faker\Provider\ru_RU\Company::inn10()
      */
     public static function inn($area_code = '')

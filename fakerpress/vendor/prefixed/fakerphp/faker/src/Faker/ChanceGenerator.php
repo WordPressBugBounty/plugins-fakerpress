@@ -6,7 +6,7 @@ use FakerPress\ThirdParty\Faker\Extension\Extension;
 
 /**
  * This generator returns a default value for all called properties
- * and methods. It works with Faker\Generator::optional().
+ * and methods. It works with FakerPress\ThirdParty\Faker\Generator::optional().
  *
  * @mixin Generator
  */

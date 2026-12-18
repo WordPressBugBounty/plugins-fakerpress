@@ -62,6 +62,13 @@ class Attachment extends Abstract_Module {
 	}
 
 	/**
+	 * @inheritDoc
+	 */
+	public function get_meta_type(): string {
+		return 'post';
+	}
+
+	/**
 	 * Binds the check that runs before WordPress deletes an attachment and its files.
 	 *
 	 * @since 0.12.0 Hooks `pre_delete_attachment`, last, so it knows whether another plugin stopped the deletion.
@@ -270,6 +277,21 @@ class Attachment extends Abstract_Module {
 	 * @return int[] Attachment IDs.
 	 */
 	public static function fetch( array $args = [] ): array {
+		$query_posts = new \WP_Query( static::fetch_args( $args ) );
+
+		return array_map( 'absint', $query_posts->posts );
+	}
+
+	/**
+	 * Builds the WP_Query arguments `fetch()` and `count()` use.
+	 *
+	 * @since 0.12.1
+	 *
+	 * @param array $args WP_Query arguments that override the defaults.
+	 *
+	 * @return array
+	 */
+	protected static function fetch_args( array $args = [] ): array {
 		$defaults = [
 			'post_type'      => 'attachment',
 			'post_status'    => [ 'any', 'trash' ],
@@ -285,10 +307,28 @@ class Attachment extends Abstract_Module {
 			],
 		];
 
-		$args        = wp_parse_args( $args, $defaults );
-		$query_posts = new \WP_Query( $args );
+		return wp_parse_args( $args, $defaults );
+	}
 
-		return array_map( 'absint', $query_posts->posts );
+	/**
+	 * Counts the attachments `fetch()` lists, without loading their IDs.
+	 *
+	 * @since 0.12.1
+	 *
+	 * @return int
+	 */
+	public static function count(): int {
+		$query = new \WP_Query(
+			static::fetch_args(
+				[
+					'nopaging'       => false,
+					'posts_per_page' => 1,
+					'no_found_rows'  => false,
+				]
+			)
+		);
+
+		return (int) $query->found_posts;
 	}
 
 	/**
@@ -747,6 +787,9 @@ class Attachment extends Abstract_Module {
 
 				// Add the Original URL to the meta of the attachment.
 				update_post_meta( $attachment_id, static::$meta_key_original_url, $attachment_data['attachment_url'] );
+
+				// parse_request() sideloads directly, so it never reaches save() and has to store the run ID here.
+				$this->store_run_id( $attachment_id );
 
 				// Update additional fields.
 				$this->update_attachment_fields( $attachment_id, $attachment_data, $request );

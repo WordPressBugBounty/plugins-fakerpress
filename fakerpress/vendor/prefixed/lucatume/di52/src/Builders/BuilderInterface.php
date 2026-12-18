@@ -1,16 +1,16 @@
 <?php
-
 /**
  * The API provided by each builder.
  *
  * @package lucatume\DI52
  */
+
 namespace FakerPress\ThirdParty\lucatume\DI52\Builders;
 
 /**
  * Interface BuilderInterface
  *
- * @package \FakerPress\ThirdParty\lucatume\DI52\Builders
+ * @package lucatume\DI52\Builders
  */
 interface BuilderInterface
 {

@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit1f4d9fbe1ae081009506064d5c0622d6
+class ComposerStaticInit01f09ee50a54a4d3137a425fcbfff3ab
 {
     public static $files = array (
         '319b802a88e47f5bab6bc0dc8566d296' => __DIR__ . '/..' . '/prefixed/autoload.php',
@@ -64,6 +64,7 @@ class ComposerStaticInit1f4d9fbe1ae081009506064d5c0622d6
         'FakerPress\\Module\\Meta' => __DIR__ . '/../..' . '/src/FakerPress/Module/Meta.php',
         'FakerPress\\Module\\Post' => __DIR__ . '/../..' . '/src/FakerPress/Module/Post.php',
         'FakerPress\\Module\\Term' => __DIR__ . '/../..' . '/src/FakerPress/Module/Term.php',
+        'FakerPress\\Module\\Term_Migration' => __DIR__ . '/../..' . '/src/FakerPress/Module/Term_Migration.php',
         'FakerPress\\Module\\User' => __DIR__ . '/../..' . '/src/FakerPress/Module/User.php',
         'FakerPress\\Plugin' => __DIR__ . '/../..' . '/src/FakerPress/Plugin.php',
         'FakerPress\\Provider\\HTML' => __DIR__ . '/../..' . '/src/FakerPress/Provider/HTML.php',
@@ -82,7 +83,9 @@ class ComposerStaticInit1f4d9fbe1ae081009506064d5c0622d6
         'FakerPress\\REST\\Endpoints\\Attachments' => __DIR__ . '/../..' . '/src/FakerPress/REST/Endpoints/Attachments.php',
         'FakerPress\\REST\\Endpoints\\Comments' => __DIR__ . '/../..' . '/src/FakerPress/REST/Endpoints/Comments.php',
         'FakerPress\\REST\\Endpoints\\Documentation' => __DIR__ . '/../..' . '/src/FakerPress/REST/Endpoints/Documentation.php',
+        'FakerPress\\REST\\Endpoints\\Erase' => __DIR__ . '/../..' . '/src/FakerPress/REST/Endpoints/Erase.php',
         'FakerPress\\REST\\Endpoints\\Posts' => __DIR__ . '/../..' . '/src/FakerPress/REST/Endpoints/Posts.php',
+        'FakerPress\\REST\\Endpoints\\Runs' => __DIR__ . '/../..' . '/src/FakerPress/REST/Endpoints/Runs.php',
         'FakerPress\\REST\\Endpoints\\Terms' => __DIR__ . '/../..' . '/src/FakerPress/REST/Endpoints/Terms.php',
         'FakerPress\\REST\\Endpoints\\Users' => __DIR__ . '/../..' . '/src/FakerPress/REST/Endpoints/Users.php',
         'FakerPress\\REST\\Interface_Endpoint' => __DIR__ . '/../..' . '/src/FakerPress/REST/Interface_Endpoint.php',
@@ -90,7 +93,10 @@ class ComposerStaticInit1f4d9fbe1ae081009506064d5c0622d6
         'FakerPress\\REST\\Traits\\Describes_Generated_Items' => __DIR__ . '/../..' . '/src/FakerPress/REST/Traits/Describes_Generated_Items.php',
         'FakerPress\\REST\\Traits\\Handles_Batching' => __DIR__ . '/../..' . '/src/FakerPress/REST/Traits/Handles_Batching.php',
         'FakerPress\\REST\\Warnings' => __DIR__ . '/../..' . '/src/FakerPress/REST/Warnings.php',
+        'FakerPress\\Run' => __DIR__ . '/../..' . '/src/FakerPress/Run.php',
+        'FakerPress\\Run_Index' => __DIR__ . '/../..' . '/src/FakerPress/Run_Index.php',
         'FakerPress\\Template' => __DIR__ . '/../..' . '/src/FakerPress/Template.php',
+        'FakerPress\\UUID' => __DIR__ . '/../..' . '/src/FakerPress/UUID.php',
         'FakerPress\\Utils' => __DIR__ . '/../..' . '/src/FakerPress/Utils.php',
         'FakerPress\\Utils\\Assets' => __DIR__ . '/../..' . '/src/FakerPress/Utils/Assets.php',
     );
@@ -98,9 +104,9 @@ class ComposerStaticInit1f4d9fbe1ae081009506064d5c0622d6
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit1f4d9fbe1ae081009506064d5c0622d6::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit1f4d9fbe1ae081009506064d5c0622d6::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit1f4d9fbe1ae081009506064d5c0622d6::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit01f09ee50a54a4d3137a425fcbfff3ab::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit01f09ee50a54a4d3137a425fcbfff3ab::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit01f09ee50a54a4d3137a425fcbfff3ab::$classMap;
 
         }, null, ClassLoader::class);
     }

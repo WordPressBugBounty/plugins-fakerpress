@@ -15,7 +15,7 @@ namespace FakerPress\ThirdParty\Composer\Autoload;
 /**
  * ClassLoader implements a PSR-0, PSR-4 and classmap class loader.
  *
- *     $loader = new \FakerPress\ThirdParty\Composer\Autoload\ClassLoader();
+ *     $loader = new FakerPress\ThirdParty\Composer\Autoload\ClassLoader();
  *
  *     // register classes with namespaces
  *     $loader->add('Symfony\Component', __DIR__.'/component');

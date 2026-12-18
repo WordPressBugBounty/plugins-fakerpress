@@ -58,7 +58,7 @@ class Populator
     /**
      * Add an order for the generation of $number records for $entity.
      *
-     * @param mixed $entity A Doctrine classname, or a \Faker\ORM\Doctrine\EntityPopulator instance
+     * @param mixed $entity A Doctrine classname, or a \FakerPress\ThirdParty\Faker\ORM\Doctrine\EntityPopulator instance
      * @param int   $number The number of entities to populate
      */
     public function addEntity($entity, $number, $customColumnFormatters = [], $customModifiers = [], $generateId = false)
