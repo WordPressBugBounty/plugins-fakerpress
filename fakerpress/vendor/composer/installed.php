@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'bordoni/fakerpress',
-        'pretty_version' => '0.12.1',
-        'version' => '0.12.1.0',
-        'reference' => 'a6e14dfc85fae674c3f7bf8d88bbcaa53f06558a',
+        'pretty_version' => '0.12.2',
+        'version' => '0.12.2.0',
+        'reference' => 'ca35e45a01d39162257b1265dfbcd7c31fb9d113',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'bordoni/fakerpress' => array(
-            'pretty_version' => '0.12.1',
-            'version' => '0.12.1.0',
-            'reference' => 'a6e14dfc85fae674c3f7bf8d88bbcaa53f06558a',
+            'pretty_version' => '0.12.2',
+            'version' => '0.12.2.0',
+            'reference' => 'ca35e45a01d39162257b1265dfbcd7c31fb9d113',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
